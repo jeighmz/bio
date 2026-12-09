@@ -76,6 +76,26 @@ footer {
   text-transform: uppercase;
 }
 
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.intro-copy {
+  min-width: 0;
+}
+
+.profile {
+  display: block;
+  width: clamp(5rem, 20vw, 10rem);
+  height: clamp(5rem, 20vw, 10rem);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 1px solid var(--rule);
+}
+
 h1 {
   margin: 0;
   font-family: var(--display);
@@ -283,6 +303,19 @@ code {
 
   .dek {
     font-size: 1.08rem;
+  }
+
+  .intro {
+    gap: 0.75rem;
+  }
+
+  .profile {
+    width: clamp(5rem, 20vw, 7rem);
+    height: clamp(5rem, 20vw, 7rem);
+  }
+
+  h1 {
+    font-size: clamp(2rem, 8.5vw, 2.7rem);
   }
 
   section {
